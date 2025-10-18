@@ -1,0 +1,296 @@
+<!DOCTYPE html><html lang="en-us"><head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+        <title>Storymachine Web Player</title>
+        <script src="GameAnalytics.min.js"></script>
+        <script src="https://sdk.crazygames.com/crazygames-sdk-v3.js"></script>
+        <style>
+body {
+    margin: 0;
+    background-color: black
+}
+
+    /* FIXME: with our GLFW example this block seems to break resizing and io.DisplaySize gets stuck */
+    .emscripten {
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        margin: 0px;
+        border: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        display: block;
+        image-rendering: optimizeSpeed;
+        image-rendering: -moz-crisp-edges;
+        image-rendering: -o-crisp-edges;
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: optimize-contrast;
+        image-rendering: crisp-edges;
+        image-rendering: pixelated;
+        -ms-interpolation-mode: nearest-neighbor;
+    }
+
+        </style>
+    <link rel="canonical" href="https://www.crazygames.com/game/seeing-things"></head>
+
+    <body>
+        <canvas class="emscripten" id="canvas" oncontextmenu="event.preventDefault()" tabindex="0"></canvas>
+        <script type="text/javascript">
+            const cgSDK = window.CrazyGames.SDK.init();
+            GameAnalytics("setEnabledInfoLog", true);
+            const GAME_KEY = "8f68aa329a816a432ea558fcdb882c24";
+            const SECRET_KEY = "2a8cf726b70aeacdeea01890c0f21b3045248943";
+
+            GameAnalytics("setEnabledInfoLog", true);
+            GameAnalytics("configureBuild", "demo-0.2.1 crazygames");
+            GameAnalytics("initialize", GAME_KEY, SECRET_KEY);
+
+            function isFullscreen() {
+                return !!(document.fullscreenElement ||    // alternative standard method
+                    document.mozFullScreenElement ||
+                    document.webkitFullscreenElement ||
+                    document.msFullscreenElement); // current working methods
+            }
+
+            function requestFullscreen() {
+                if(isFullscreen()) return;
+                if (document.documentElement.requestFullscreen) {
+                    document.documentElement.requestFullscreen();
+                } else if (document.documentElement.msRequestFullscreen) {
+                    document.documentElement.msRequestFullscreen();
+                } else if (document.documentElement.mozRequestFullScreen) {
+                    document.documentElement.mozRequestFullScreen();
+                } else if (document.documentElement.webkitRequestFullscreen) {
+                    document.documentElement.webkitRequestFullscreen(Element.ALLOW_KEYBOARD_INPUT);
+                }
+            }
+            function exitFullscreen() {
+                if(!isFullscreen()) return;
+
+                if (document.exitFullscreen) {
+                    document.exitFullscreen();
+                } else if (document.msExitFullscreen) {
+                    document.msExitFullscreen();
+                } else if (document.mozCancelFullScreen) {
+                    document.mozCancelFullScreen();
+                } else if (document.webkitExitFullscreen) {
+                    document.webkitExitFullscreen();
+                }
+            }
+            function toggleFullscreen() {
+                if (isFullscreen()) {
+                    requestFullscreen();
+                } else {
+                    exitFullscreen();
+                }
+                // Rotate screen to landscape orientation (if supported)
+                if (screen.orientation && screen.orientation.lock) {
+                    screen.orientation.lock('landscape');
+                }
+            }
+
+            const RafHandler = {
+                rafId: null,
+                rafCallback: null,
+                originalRequestAnimationFrame: window.requestAnimationFrame,
+
+                paused: false,
+
+                request(callback) {
+                    this.rafCallback = callback;
+                    if(this.paused) return;
+                    this.rafId = this.originalRequestAnimationFrame.call(window, callback);
+                    return this.rafId;
+                },
+
+                pause() {
+                    if (!this.rafId) return;
+                    window.cancelAnimationFrame(this.rafId);
+                    this.rafId = null;
+                    this.paused = true;
+                },
+
+                resume() {
+                    if (!this.rafCallback) return;
+                    this.paused = false;
+                    this.request(this.rafCallback);
+                }
+            };
+
+            window.requestAnimationFrame = RafHandler.request.bind(RafHandler);
+
+
+            let runningAd = null;
+            function runAd(adType, placementName) {
+                console.log('runAd');
+                runningAd = new Promise((res, rej) => {
+                    adResolve = res;
+                    adReject = rej;
+                });
+
+                let start = null;
+                const callbacks = {
+                    adStarted: () => {
+                        start = Date.now();
+                        GameAnalytics('addAdEvent',
+                            'show',
+                            'video',
+                            'crazygames',
+                            placementName
+                        );
+
+                    },
+                    adError: (e) => {
+                        let adError = 'unknown';
+                        switch (e.status) {
+                            case 'ads-unavailable':
+                                adError = 'no_fill';
+                                break;
+                            case 'network-error':
+                                adError = 'offline';
+                                break;
+                            case 'no-zoneid':
+                                adError = 'invalid_request';
+                                break;
+                            case 'ad-maximum':
+                            case 'ad-blocker':
+                            case 'ad-violation':
+                            case 'cors-error':
+                                break;
+                            default:
+                                adError = null;
+                                /* Not an error, user might just have canceled */
+                        }
+
+                        if (adError !== null) {
+                            GameAnalytics('addAdEventWithNoAdReason',
+                                'failed_show',
+                                'video',
+                                'crazygames',
+                                placementName,
+                                adError
+                            );
+                        }
+                        adReject(e.status);
+
+                    },
+                    adFinished: () => {
+                        const elapsedTime = Date.now() - start;
+                        GameAnalytics('addAdEventWithDuration',
+                            'show',
+                            'video',
+                            'crazygames',
+                            'loading',
+                            elapsedTime
+                        );
+                        adResolve();
+                    }
+                };
+
+                window.CrazyGames.SDK.ad.requestAd(adType, callbacks);
+
+                return runningAd;
+            }
+
+            var Module = {
+                showAd: (placementName) => {
+                    console.log('showAd', placementName);
+                    RafHandler.pause();
+                    return runAd('rewarded', placementName)
+                        .catch(e => {console.error(e); return e; })
+                        .finally(() => RafHandler.resume());
+                },
+                onLoadSceneStart: async (path) => {
+                    const sceneName = path;//path.split('/')[1].split('.')[0];
+                    console.log("Starting Scene Load", sceneName);
+                    await cgSDK;
+                    window.CrazyGames.SDK.game.loadingStart();
+
+                    /* Only show ads on main game scenes */
+                    if(!sceneName.startsWith('LV_')) return;
+
+                    runAd('video');
+                },
+                onLoadSceneEnd: async (path) => {
+                    await cgSDK;
+                    window.CrazyGames.SDK.game.loadingStop();
+
+                    RafHandler.pause();
+                    /* Wait until ad has played */
+                    try {
+                        await runningAd;
+                        console.log('Ad finished.');
+                    } catch {
+                        /* ignore */
+                        console.error('Ad view failed, continuing.');
+                    }
+                    RafHandler.resume();
+
+                    const sceneName = path.split('/')[1].split('.')[0];
+                    GameAnalytics("addProgressionEvent", "Start", sceneName);
+                    if(sceneName.startsWith('LV_')) {
+                        window.CrazyGames.SDK.game.gameplayStart();
+                    }
+                    if(sceneName == 'Success') {
+                        window.CrazyGames.SDK.game.happytime();
+                    }
+
+                    if(sceneName == 'Success' || sceneName == 'GameOver') {
+                        window.CrazyGames.SDK.game.gameplayStop();
+                    }
+                },
+                setWindowMode: (mode) => {
+                    const FULLSCREEN = 0;
+                    if(mode == FULLSCREEN) requestFullscreen();
+                    else exitFullscreen();
+                },
+                getWindowMode: () => {
+                    const FULLSCREEN = 0;
+                    const WINDOWED = 1;
+                    return isFullscreen() ? FULLSCREEN : WINDOWED;
+                },
+                preRun: [],
+                postRun: [
+                    async () => {
+                        Module._SetJavaScriptCallbacks();
+                        await cgSDK;
+                    }
+                ],
+                print: function (text) {
+                    text = Array.prototype.slice.call(arguments).join(' ');
+                    console.log(text);
+                }
+                ,
+                printErr: function (text) {
+                    text = Array.prototype.slice.call(arguments).join(' ');
+                    console.error(text);
+                },
+                canvas: (function () {
+                    var canvas = document.getElementById('canvas');
+                    //canvas.addEventListener("webglcontextlost", function(e) { alert('FIXME: WebGL context lost, please reload the page'); e.preventDefault(); }, false);
+                    return canvas;
+                })(),
+                setStatus: function (text) {
+                    console.log("status: " + text);
+                },
+                monitorRunDependencies: function (left) {
+                    // no run dependencies to log
+                }
+            };
+            window.onerror = function () {
+                console.log("onerror: " + event);
+            };
+        </script>
+
+        <script type="module">
+            import initModule from "./StoryMachinePlayer.js";
+          initModule(Module);
+        </script>
+
+    
+
+
+
+
+</body></html>

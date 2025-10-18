@@ -1,0 +1,1008 @@
+Lorem Ipsum=Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Dui id ornare arcu odio ut sem nulla. Nullam ac tortor vitae purus faucibus. Adipiscing bibendum est ultricies integer.
+
+### MENU
+
+Easy=EASY
+Normal=NORMAL
+Hard=HARD
+Title NomsMissed=ANOMALIES MISSED
+AnomaliesMissed=MISSED
+Level Select=LEVEL SELECT
+Game Over=GAME   OVER
+Success=SHIFT COMPLETE
+Back=BACK
+Continue=CONTINUE
+Credits=CREDITS
+Main Menu=MAIN MENU
+Options=OPTIONS
+Retry=RETRY
+Quit=QUIT
+Quit No=NO
+Paused=PAUSE
+Start=START
+Yes=YES
+Wishlist=WISHLIST
+Demo=DEMO
+Demon=DEMON
+Demo Thanks=THANKS FOR PLAYING!
+Wishlist Holes=Wishlist Now
+
+### LEVEL SELECT/TICKER
+
+Loading=Loading
+Demo Ticker Quip02=He’s right behind you.
+Demo Ticker Quip01=Don’t be an anomaly. Click here to <color=“#fcc12b”>WISHLIST</color> Seeing Things.
+Ticker Quip 01=You can switch rooms using the arrows.
+Ticker Quip 02=Cravencorp is hiring! (Demons need not apply.)
+Ticker Quip 03=Time is critical. Be careful of incorrect submissions.
+Ticker Quip 04=Hold and release with good timing to fix full-screen anomalies (FSAs).
+Ticker Quip 05=Some anomalies have variations. Be ever vigilant.
+Ticker Quip 06=What caused the [Redacted] Breech? And who [redacted] all the donuts?
+Ticker Quip 07=Trust Cravencorp. Voted best company not opening portals to hell.
+Ticker Quip 08=He’s waiting and watching you watching and waiting.
+Ticker Quip 09=Having trouble seeing things? Click the Game Over MISSED button for hints.
+Ticker Quip 10=Too many incorrect submissions will lead to a penalty mini-game.
+Ticker Quip 11=As everyone knows, demons can’t see cheese.
+Ticker Quip 12=Demons can’t count fish.
+Ticker Quip 13=Demons won’t squeak rubber duckies.
+Ticker Quip 14=Woodcutter is always lurking.
+Ticker Quip 15=Staying too long in a room can cause Presence Paradoxes. Keep it moving!
+Ticker Quip 16=Some anomalies will lock the room until they are fixed. Watch out!
+Ticker Quip 17=Anomalies might make sounds. Keep your ears open too!
+Ticker Quip 18=Cravencorp is not liable for any damages from world ending anomalies.
+
+### LEVEL SELECT
+
+Title Museum=Museum
+Title Aparment=Apartment
+Title House=House
+Title Unknown=???
+Difficulty=Difficulty:
+Easy Mode Details=4 rooms\n+\nanomalies
+Normal Mode Details=5 rooms\n+\nmore anomalies
+Hard Mode Details=6 rooms\n+\neven more anomalies
+Easy Mode APt Details=4 rooms\n+\nanomalies
+Normal Mode Apt Details=5 rooms\n+\nmore anomalies
+Hard Mode Apt Details=6 rooms\n+\neven more anomalies
+Easy Mode House Details=5 rooms\n+\nanomalies
+Normal Mode House Details=6 rooms\n+\nmore anomalies
+Hard Mode House Details=7 rooms\n+\neven more anomalies
+Hard Mode Unlock=Available only in full game
+Normal Mode Unlock=Complete Museum on EASY to unlock
+
+### UI
+
+Quit Game=Quit the game?
+ESC=ESC
+Unpause=ESC
+Mission Easy=Fix anomalies until 04:00
+Mission Normal=Fix anomalies until 05:00
+Mission Hard=Fix anomalies until 06:00 AM
+Mission Tutorial Click=Press and Hold over suspicious area to submit query
+Nom Fixed=Anomaly fixed:
+Nom Not Found=404 error: \nanomaly undetected…
+Progress Warning=(progress will be lost!)
+Return Main=Return to Main Menu?
+System Failure=System Failure! Too many anomalies
+Too Many Anomalies=Warning! Too many anomalies!
+Total Noms Fixed=Anomalies fixed:
+Anomaly Unrevealed=Presence Paradox
+Wishlist Now=wishlist NOW on Steam
+Wishlist Please=If you have enjoyed this demo, please <color=“#ff9000”>WISHLIST</color> Seeing Things on Steam. \nThis will help us out greatly and it will let you know when the full game is released!\n\nCarry on.
+Wishlist Please hover=If you have enjoyed this demo, please <color=“#fcc12b”>WISHLIST</color> Seeing Things on Steam. \nThis will help us out greatly and it will let you know when the full game is released!\n\nCarry on.
+Socials Divider=/
+Newsletter Signup=Newsletter
+
+### CUTSCENES
+
+Berenstein=Berenstein
+CS Cheese01=According to our research, demons cannot see cheese.
+
+### EFFECTS
+
+Nom Effect Blizzard=Room:\nblizzard
+Nom Effect Bloom=Screen:\nbloom
+Nom Effect Blur=Camera:\nfocus
+Nom Effect Chroma=Screen:\nchromatic aberration
+Nom Effect Darkness=Room:\nlights out
+Nom Effect Earthquke=Room:\nearthquake
+Nom Effect Fog=Room:\nthe fog
+Nom Effect Invert=Camera:\ncolor inversion
+Nom Effect MaskPOV=Screen:\nkiller mask
+Nom Effect Observation=Screen:\nobservation mode
+Nom Effect Pixelate=Screen:\npixels
+Nom Effect Posterize=Screen:\nposterize
+Nom Effect Radioactive=Room:\nradioactive
+Nom Effect RedHot=Room:\nred hot
+Nom Effect Roaches=Screen:\ninfestation
+Nom Effect RoomFlip=Screen:\nupside down
+Nom Effect Saturate=Screen:\nkiller colors
+Nom Effect Stink=Room:\nstink cloud
+Nom Effect VHS=Screen:\nV/H/S
+Nom Effect Visitor=Room:\ncongradamutations!
+Nom Effect Wave=Screen:\nwaves
+
+### ANOMALY TYPES
+
+Type Nom Achievement=Achievement
+Type Nom Bedazzle=Bedazzle
+Type Nom Bikini=Bikini
+Type Nom Carousel=Carousel
+Type Nom Chasm=Chasm
+Type Nom Configuration=Configuration
+Type Nom Creature=Creature
+Type Nom Cryptograph=Cryptograph
+Type Nom Disco=Disco
+Type Nom Drawing=Drawing
+Type Nom Extra Object=Materialization
+Type Nom Figure=Entity
+Type Nom Infestation=Infestation
+Type Nom Lights=Illumination
+Type Nom Morph=Transformation
+Type Nom Motion=Movement
+Type Nom OnOff=On/Off
+Type Nom OpenClose=Opening/Closing
+Type Nom Orientation=Orientation
+Type Nom Painting=Painting
+Type Nom Placement=Displacement
+Type Nom Possession=Possession
+Type Nom Resize=Distortion
+Type Nom Reveal=Unveiling
+Type Nom Screen=Aberration
+Type Nom Squeezed=Squeezed
+Type Nom Shadow=Shadow
+Type Nom Statue=Apparition
+Type Nom Stopped=Stoppage
+Type Nom Transform=Transformation
+Type Nom Unidentified=Unidentified
+Type Nom Vanish=Vanishing
+
+### OPTIONS
+
+Windowed Screen=Windowed
+Full Screen=Full Screen
+Volume=Volume
+Volume Min=off
+Volume Max=full
+Language=Language
+Language English=English
+Language French=French
+Language German=German
+Language Russian=Russian
+Language Spanish=Spanish
+Version Number=ver. 1.13
+Version Number SE=ver. 1.13SE
+
+### MUSEUM
+
+Nom Fake Clock=Clock:\n6:66
+
+### MUSEUM/MUSEUM ENTRANCE
+
+Nom Entrance Pegasus=Vanishing: \npegasus wings
+Nom Entrance Spider=Creature: \nspider!
+Nom Entrance GoldenApple=Transformation: \ngolden apple
+Nom Entrance Doors=Opening/Closing: \nthe doors
+Nom Entrance Kiosk=Screen: \nkiosk eyeball
+Nom Entrance FarPainting=Painting: \ndistant landscape
+Nom Entrance Shadow=Shadow: \ncreeper
+Nom Entrance Intruder=Apparition: \nmezzanine maiden
+Nom Entrance Dummy=Possession: \nChuckles
+Nom Entrance Dracula 3D=Painting:\nDracula in 3D
+Nom Entrance Sculpture=Transformation: \nvase o’ bones
+Nom Entrance Panel=Unveiling: \nsecret panel
+Nom Entrance Stanchions=Displacement: \nred velvet rope
+Nom Entrance SurrealP=Painting: \nBird in Flight
+Nom Entrance Vase=Distortion: \nvase
+Nom Entrance Apple=Displacement: \napple
+Nom Entrance Carpet=Vanishing: \nred carpet
+Nom Entrance Eyeball=Anomaly fixed: \nbanister eyeball
+Nom Entrance Unicorn=Anomaly fixed: \nunicorn
+Nom Entrance Coffin=Materialization: \nceiling coffin
+Nom Entrance TheBirds=Painting: \nThe Birds
+Nom Entrance Foliage=Anomaly fixed: \nfoliage painting
+Nom Entrance PoliceTape=Materialization: \npolice tape
+Nom Entrance Redrum=Cryptograph: \nredrum
+Nom Entrance AngelWings=Painting: \nangel wings
+Nom Entrance Passage=Unveiling: \nstairs T-Rex
+Nom Entrance Runes=Anomaly fixed: \ncryptic runes
+
+### MUSEUM/MUSEUM MODERN ART
+
+Nom Modern Sclera=Materialization:\nsclera
+Nom Modern Tentacles=Creature:\ntentacles
+Nom Modern Hand=Orientation:\nmetal hand
+Nom Modern MummyArm=Entity:\nmummy’s arm
+Nom Modern Bench=Orientation:\nbench
+Nom Modern Eyeball=Possession:\nmodern eyeball
+Nom Modern Brow=Displacement:\nbrow
+Nom Modern Ball=Vanishing:\nball
+Nom Modern Gears=On/Off:\ngears
+Nom Modern RotateP=Painting:\nSide Eye
+Nom Modern Teddy=Displacement:\nteddy bear
+Nom Modern Floorboard=Orientation:\nfloorboard
+Nom Modern Voodoo=Anomaly fixed:\nvoodoo doll
+Nom Modern MoveP=Painting: \nGiant’s Gaze
+Nom Modern TurnHead=Transformation:\nstatue’s gaze
+Nom Modern Sphere=Movement:\nsentinel sphere
+Nom Modern Vent=Anomaly fixed:\nvent
+Nom Modern Rug=Anomaly fixed:\nrug
+Nom Modern Mouse=Creature:\nmouse?
+Nom Modern Security=Materialization:\nsecurity camera
+Nom Modern Bikini=Bikini:\nbottom
+Nom Modern Bust=Orientation:\nbust
+Nom Modern Doll=Anomaly fixed:\ncreepy doll
+Nom Modern ExtraP=Painting:\npainting from beyond
+Nom Modern Square=Anomaly fixed:\nsquare painting
+Nom Modern Scribbles=Painting:\nimpostor X_X
+Nom Modern Woodcutter=Painting:\nWoodcutter
+Nom Modern Shield=Anomaly fixed:\nshield
+Nom Modern MonkeyPaw=Anomaly fixed:\nmonkey paw
+Nom Modern Light=Illumination:\nceiling light
+Nom Modern Carrot=Anomaly fixed:\nBeacon’s Bluff artifact
+
+### MUSEUM/MUSEUM DINOS
+
+Nom Dinos REX=Creature:\nREX!
+Nom Dinos Rider=Entity:\nskeleton rider
+Nom Dinos Doors=Opening/Closing:\ndoors
+Nom Dinos HideFossil=Vanishing:\nfossil
+Nom Dinos Skull=Transformation:\ndemon skull
+Nom Dinos Fossil=Transformation:\ndemon fossil
+Nom Dinos Steg=Painting:\nStegosaurus
+Nom Dinos Intruder=Entity:\nWoodcutter
+Nom Dinos Shoe=Transformation:\nbone shoe
+Nom Dinos Exit=Cryptograph:\nexit sign
+Nom Dinos TRexEye=Possession:\nT-Rex eyeball
+Nom Dinos Cthulhu=Anomaly fixed:\nCthulhu
+Nom Dinos WeirdBones=Transformation:\nbone figure
+Nom Dinos Bird=Creature:\ncrow
+Nom Dinos Egg=Transformation:\negg
+Nom Dinos Extinguisher=Anomaly fixed:\nfire extinguisher
+Nom Dinos Gojira=Anomaly fixed:\natomic breath
+Nom Dinos Horn=Transformation:\nTriceratops horn
+Nom Dinos Carousel=Carousel:\nlight show
+Nom Dinos Eyeball=Anomaly fixed:\nfloor eyeball
+Nom Dinos Hallway=Materialization:\nhallway tail
+Nom Dinos FloorBone=Movement:\nit’s alive!
+Nom Dinos Tooth=Transformation:\ngold tooth
+Nom Dinos Hands=Anomaly fixed:\nceiling hands
+Nom Dinos Shadow=Shadow:\nwindow figure
+Nom Dinos Snail=Creature:\nsnail
+Nom Dinos Arm=Anomaly fixed:\nT-Rex arm
+Nom Dinos Drawing=Drawing:\ndino
+
+### MUSEUM/MUSEUM STORAGE
+
+Nom Storage Mouse=Creature:\npublic domain mouse
+Nom Storage Eyeball=Possession:\nvent eyeball
+Nom Storage Sticker=Vanishing:\ndanger sticker
+Nom Storage Candle=Possession:\ncandle
+Nom Storage Skull=Vanishing:\nskull
+Nom Storage Door=Opening/Closing:\ncrate door
+Nom Storage Lamp=Vanishing:\nceiling light
+Nom Storage Not2B=Cryptograph:\nthat is the question
+Nom Storage Hole=Displacement:\nhole
+Nom Storage Pantry=Transformation:\npantry
+Nom Storage KillerP=Painting:\nkiller stairs
+Nom Storage Josie=Painting:\nWoodcutter
+Nom Storage Peekaboo=Painting:\npeekaboo!
+Nom Storage RedBox=Displacement:\nred box
+Nom Storage Knife=Orientation:\nstatue with knife
+Nom Storage Handle=Opening/Closing:\nvalve
+Nom Storage Goblin=Anomaly fixed:\ngoblin
+Nom Storage HideCrate=Anomaly fixed:\ndisappearing crate
+Nom Storage Clown=Anomaly fixed:\nclown!
+Nom Storage Jack=Transformation: \njack-in-the-box
+Nom Storage Ghost=Materialization:\nbowler hat
+Nom Storage AlienCrate=Transformation:\nalien crate
+Nom Storage Cyclops=Anomaly fixed:\ncyclops eye
+Nom Storage Exit=Anomaly fixed:\nexit sign
+Nom Storage Face=Anomaly fixed:\nThomas
+Nom Storage Gear=Anomaly fixed:\ngear
+Nom Storage Grabby Hands=Transformation:\ngrabby hands
+Nom Storage Mannequin=Unveiling:\nmanly statue
+Nom Storage Moth=Anomaly fixed:\nmoth
+Nom Storage Sold=Materialization:\nsold sticker
+Nom Storage Scratches=Cryptograph:\n13 scratches
+Nom Storage Umbrella=Vanishing:\numbrella\n
+Nom Storage VintageDoll=Anomaly fixed:\nvintage doll
+Nom Storage YetiPaw=Anomaly fixed:\nYeti paw
+
+### MUSEUM/MUSEUM EGYPT
+
+Nom Egypt Intruder=Entity:\nWoodcutter
+Nom Egypt Pottery=Vanishing:\npottery
+Nom Egypt Snake=Creature:\nsneaky snakey
+Nom Egypt column=Transformation:\npeacock column
+Nom Egypt Camera=Materialization:\nsecurity camera
+Nom Egypt Eyeball=Possession:\nEye of Horus
+Nom Egypt Passage=Unveiling:\nsecret passage
+Nom Egypt Arm=Entity:\nbloody arm
+Nom Egypt Dog=Transformation:\nbad dog
+Nom Egypt Arrow=Transformation:\nthis way up
+Nom Egypt Coffin=Orientation:\ncoffin lid
+Nom Egypt WetFloor=Displacement:\nwet floor sign
+Nom Egypt Candy=Transformation:\ncandy corn
+Nom Egypt Wings=Anomaly fixed:\ncoffin wings
+Nom Egypt Monkey=Materialization:\ncymbals monkey
+Nom Egypt Edmund=Entity:\nEdmund
+Nom Egypt Emojis=Cryptograph:\nemojis
+Nom Egypt ExtraLeg=Creature:\nraven
+Nom Egypt Hawaii=Materialization:\nHawaiian skirt
+Nom Egypt maskEyes=Possession:\ndeath mask
+Nom Egypt Palm=Vanishing:\npalm tree
+Nom Egypt PuddleMan=Materialization:\npuddle skeleton
+Nom Egypt Pyramid=Materialization:\npyramid
+Nom Egypt RatEyes=Creature:\nrat
+Nom Egypt RubyEyes=Bedazzle:\nruby eyes
+Nom Egypt Sadako=Anomaly fixed:\nringu
+Nom Egypt Shadow=Anomaly fixed:\ntall man
+Nom Egypt Skulls=Anomaly fixed:\nskulls
+
+### MUSEUM/MUSEUM COURTYARD
+
+Nom Courtyard Eyeball=Possession:\nlantern eyeball
+Nom Courtyard Columns=Transformation:\nlegs for days
+Nom Courtyard Buddha=Transformation:\nCthuddha
+Nom Courtyard TreeMan=Possession:\nmanly tree
+Nom Courtyard Hands=Materialization:\nhandprints
+Nom Courtyard Crow=Creature:\ncrow
+Nom Courtyard SkullDoor=Possession:\nskull door
+Nom Courtyard Placard=Cryptograph:\n666
+Nom Courtyard Shield=Transformation:\ncrest
+Nom Courtyard Blood=Transformation:\nBLOOD!
+Nom Courtyard Intruder=Entity:\nWoodcutter
+Nom Courtyard Jug=Transformation:\nboombox
+Nom Courtyard Barry=Anomaly fixed:\nBarry
+Nom Courtyard Pit=Chasm:\nbottomless pit
+Nom Courtyard Bucket=Displacement:\nbucket
+Nom Courtyard Cocoon=Anomaly fixed:\ncocoon
+Nom Courtyard Gravestone=Transformation:\ngravestone
+Nom Courtyard Poster=Anomaly fixed:\nconcert poster
+Nom Courtyard Lantern=Anomaly fixed:\nextra lantern
+Nom Courtyard Owl=Creature:\nowl
+Nom Courtyard Paperboat=Vanishing:\npaperboat
+Nom Courtyard RedDoor=Opening/Closing:\nred door
+Nom Courtyard RedLight=Illumination:\nred light district
+Nom Courtyard Shark=Anomaly fixed:\nSHARK!
+Nom Courtyard StatueHead=Transformation:\nhead in hand
+Nom Courtyard Sword=Materialization:\nsword
+Nom Courtyard Tire=Vanishing:\ntire swing
+Nom Courtyard TreeArms=Possession:\ntree arms
+Nom Courtyard Snake=Creature:\nblack cat
+Nom Courtyard ZombieHead=Anomaly fixed:\nzombie head
+
+### APARTMENT/APT ENTRYWAY
+
+Nom Apt EntrywayWanted=Transformation:\nwanted poster
+Nom Apt Entryway StickyNote=Materialization:\nsticky note
+Nom Apt Entryway MailboxHand=Entity:\nmailbox fingies
+Nom Apt Entryway BoxEyeball=Possession:\nbox eyeball
+Nom Apt Entryway Cherub=Apparition:\ncherub
+Nom Apt Entryway MailFlap=Movement:\nmail flap
+Nom Apt Entryway LetterHandprint=Materialization:\nbloody handprint
+Nom Apt Entryway Poop=Cryptograph:\nPOOP
+Nom Apt Entryway Ashtray=Illumination:\nashtray
+Nom Apt Entryway TrashTongue=Possession:\ntrash tongue
+Nom Apt Entryway Wormhole=Chasm:\nwormhole
+Nom Apt Entryway SnowyFloor=Materialization:\nsnowy floor
+Nom Apt Entryway Icicles=Materialization:\nicicles
+Nom Apt Entryway SnowmanOutside=Possession:\nsnowman wants in
+Nom Apt Entryway WallMan=Apparition:\nman in sling
+Nom Apt Entryway MailboxDoors=Opening/Closing:\nmailbox door
+Nom Apt Entryway Woodcutter=Entity:\nColdcutter
+Nom Apt Entryway TeddyBear=Vanishing:\nwhite teddy
+Nom Apt Entryway SnowmanInside=Possession:\nsnowman is here
+Nom Apt Entryway NoFishing=Cryptograph:\nNo Fishing!
+Nom Apt Entryway Cardboard=Vanishing:\ncardboard
+Nom Apt Entryway MailboxRow=Transformation:\nmore mailboxes
+Nom Apt Entryway Amazong=Cryptograph:\nAmazong
+Nom Apt Entryway Illuminati=Cryptograph:\nIlluminati
+Nom Apt Entryway BaseballBat=Materialization:\nbaseball bat
+Nom Apt Entryway DoorChain=Materialization:\nchained door
+Nom Apt Entryway LightSwitch=Displacement:\nlight switch
+
+### APARTMENT/APT LOBBY
+
+Nom Apt Lobby ThirstyWoman=Apparition:\nthirsty woman
+Nom Apt Lobby HellScrawl=Cryptograph:\nhell scrawl
+Nom Apt Lobby BigBoy=Apparition:\nbig boy
+Nom Apt Lobby Mosaic=Painting:\ncensored
+Nom Apt Lobby Cuckoo=Possession:\ncuckoo
+Nom Apt Lobby ElevatorEyes=Creature:\nrat swarm
+Nom Apt Lobby HellBelow=Illumination:\nhell below
+Nom Apt Lobby Lump=Distortion:\nlump
+Nom Apt Lobby RedBalloon=Materialization:\nred balloon
+Nom Apt Lobby GiantRedHand=Entity:\nbig red hand
+Nom Apt Lobby SpinningLamp=Movement:\nsconce
+Nom Apt Lobby BanisterEyeball=Possession:\nbanister eyeball
+Nom Apt Lobby Sunglasses=Painting:\ncool shades
+Nom Apt Lobby StairsPerson=Apparition:\nperson under the stairs
+Nom Apt Lobby DevilDino=Creature:\ndevil dino
+Nom Apt Lobby Venus=Orientation:\nVenus
+Nom Apt Lobby ElevatorGate=Opening/Closing:\nelevator gate
+Nom Apt Lobby Ladder=Transformation:\nladder banister
+Nom Apt Lobby HandLamp=Transformation:\ntorch bearer
+Nom Apt Lobby ExtraLight=Materialization:\nceiling light
+Nom Apt Lobby HalfFloor=Cryptograph:\nhalf floor
+Nom Apt Lobby RedTeddy=Displacement:\nred teddy
+Nom Apt Lobby ElevatorDoor=Vanishing:\nelevator door
+Nom Apt Lobby AptDoor=Opening/Closing:\napartment door
+Nom Apt Lobby BloodMat=Transformation:\nblood mat
+Nom Apt Lobby StairLegs=Entity:\na leg up
+Nom Apt Lobby Woodcutter=Entity:\nStaircutter
+
+### APARTMENT/APT HALLWAY
+
+Nom Apt Hallway Eyes=Room:\neyes everywhere
+Nom Apt Hallway GlassHands=Painting:\ngreasy hands
+Nom Apt Hallway DonutHoles=Cryptograph:\ndonut holes
+Nom Apt Hallway Door=Vanishing:\napartment door
+Nom Apt Hallway YellowTeddy=Displacement:\nyellow teddy
+Nom Apt Hallway TrainCars=Painting:\nchoo choo train
+Nom Apt Hallway Candelabra=Posession:\ncandelabra
+Nom Apt Hallway Widow=Entity:\nwidow
+Nom Apt Hallway Spiral=Unveiling:\nspiral
+Nom Apt Hallway RollingBall=Materialization:\nred ball
+Nom Apt Hallway SpinPainting=Movement:\npropeller painting
+Nom Apt Hallway DeadElf=Entity:\ndead elf
+Nom Apt Hallway BrickDoor=Transformation:\nbrick door
+Nom Apt Hallway CatButt=Painting:\ncat butt
+Nom Apt Hallway PlayingCards=Materialization:\nace of hearts
+Nom Apt Hallway BrickPassage=Unveiling:\nbrick passage
+Nom Apt Hallway SconceFlip=Orientation:\nsconce
+Nom Apt Hallway HandLamp=Transformation:\nhand lamp
+Nom Apt Hallway DoorHand=Entity:\ndemon hand
+Nom Apt Hallway TrainFall=Orientation:\ntoy train
+Nom Apt Hallway PaintingMoved=Displacement:\npainting
+Nom Apt Hallway HallSafe=Transformation:\nhall safe
+Nom Apt Hallway TrainTracks=Materialization:\ntrain tracks
+Nom Apt Hallway NightSky=Unveiling:\nnight sky
+Nom Apt Hallway Head=Apparition:\nhallway head
+Nom Apt Hallway Hallcutter=Entity:\nHallcutter
+Nom Apt Hallway VanishingPainting=Vanishing:\npainting
+Nom Apt Hallway LittleRedDoor=Materialization:\nlittle red door
+Nom Apt Hallway GuardianLion=Apparition:\nguardian lion
+Nom Apt Hallway DoorknobEyeball=Possession:\ndoorknob eyeball
+
+### APARTMENT/ELEVATOR
+
+Nom Apt Elevator Eyeball=Possession:\nelevator eyeball
+Nom Apt Elevator ChibiCat=Drawing:\nchibi cat
+Nom Apt Elevator WallKeyboard=Unveiling:\nwall keyboard
+Nom Apt Elevator Capybara=Cryptograph:\ncapybara
+Nom Apt Elevator DevilTail=Entity:\ndevil tail
+Nom Apt Elevator Lever=Orientation:\nlever
+Nom Apt Elevator Toilet=Transformation:\ntoilet
+Nom Apt Elevator Cityscape=Unveiling:\ncityscape
+Nom Apt Elevator BucketBlood=Materialization:\nbucket o’ blood
+Nom Apt Elevator Gate=Opening/Closing:\ngate
+Nom Apt Elevator Shaft=Chasm:\nelevator shaft
+Nom Apt Elevator DirtyGirl=Entity:\ndirty girl
+Nom Apt Elevator Woodcutter=Entity:\nWoodcutter
+Nom Apt Elevator NoPooping=Cryptograph:\nno pooping
+Nom Apt Elevator Chuckles=Possession:\nChuckles
+Nom Apt Elevator Longcat=Cryptograph:\nlong cat
+Nom Apt Elevator BloodTrail=Materialization:\nblood trail
+Nom Apt Elevator MissingCat=Creature:\nmissing cat?
+Nom Apt Elevator Chain=Materialization:\nchain
+Nom Apt Elevator Handprint=Materialization:\nhandprint
+Nom Apt Elevator 666=Cryptograph:\n$666
+Nom Apt Elevator PullTab=Vanishing:\npull tab
+Nom Apt Elevator 9Persons=Cryptograph:\n9 persons
+Nom Apt Elevator Fork=Materialization:\nfork
+Nom Apt Elevator Panel=Materialization:\ncontrol panel
+Nom Apt Elevator ButcherKnife=Materialization:\nbutcher knife
+Nom Apt Elevator BrownTeddy=Materialization:\nbrown teddy
+Nom Apt Elevator HomeAlone=Possession:\nhome alone
+Nom Apt Elevator WallExtend=Distortion:\nwall\n
+Nom Apt Elevator Pipe=Materialization:\npipe
+
+### APARTMENT/APT APARTMENT
+
+Nom Apt Apartment TrippyPainting=Painting:\nballerina
+Nom Apt Apartment RecliningBlonde=Painting:\nreclining blonde
+Nom Apt Apartment ChairFacing=Orientation:\ndining chair
+Nom Apt Apartment FloorPhone=Materialization:\ntelephone
+Nom Apt Apartment CouchFeet=Entity:\ncouch feet
+Nom Apt Apartment Snail=Creature:\nsnail
+Nom Apt Apartment Deathday=Cryptograph:\nhappy deathday
+Nom Apt Apartment Mannequin=Entity:\nmannequin
+Nom Apt Apartment DiningDoor=Opening/Closing:\ndining room door
+Nom Apt Apartment WoodcutterPainting=Painting:\nWoodcutter
+Nom Apt Apartment LowrySitting=Entity:\nbirthday boy
+Nom Apt Apartment Banana=Transformation:\nbanana
+Nom Apt Apartment GiantEyeball=Possession:\ngiant eyeball
+Nom Apt Apartment ThiccCarpet=Possession:\nthicc carpet
+Nom Apt Apartment EclipsePainting=Movement:\neclipse painting
+Nom Apt Apartment TVTestPattern=Transformation:\ntv test pattern
+Nom Apt Apartment PurpleTeddy=Materialization:\ncelebratory teddy
+Nom Apt Apartment EvilHeadCU=Entity:\nblue man
+Nom Apt Apartment SidewaysSwitch=Orientation:\nlight switch
+Nom Apt Apartment Pillow=Vanishing:\npillow
+Nom Apt Apartment BirthdayCake=Materialization:\ntiered cake
+Nom Apt Apartment BirthdaySkull=Transformation:\nskull icon
+Nom Apt Apartment HangingHead=Apparition:\ndangling head
+Nom Apt Apartment ChairHide=Vanishing:\ndining chair
+Nom Apt Apartment LampPlug=Displacement:\nlamp plug
+Nom Apt Apartment Present=Vanishing:\npresent
+Nom Apt Apartment Poison=Transformation:\npoison label
+Nom Apt Apartment BigBone=Materialization:\ndino bone
+Nom Apt Apartment ExtraLamp=Materialization:\nextra lamp
+Nom Apt Apartment TVDial=Materialization:\ntv dial
+Nom Apt Apartment MissingBalloon=Vanishing:\nballoon
+Nom Apt Apartment BlueUmbrella=Displacement:\numbrella
+Nom Apt Apratment Owl=Creature:\nowl
+
+### APARTMENT/NURSERY
+
+Nom Apt Nursery FGH=Cryptograph:\n666
+Nom Apt Nursery I=Vanishing:\nletter I
+Nom Apt Nursery JKL=Cryptograph:\nbad word
+Nom Apt Nursery P=Cryptograph:\nnumber 9
+Nom Apt Nursery QRS=Cryptograph:\nword play
+Nom Apt Nursery WX=Displacement:\nletters
+Nom Apt Nursery Hole=Chasm:\nthis is my hole
+Nom Apt Nursery PinkEye=Possession:\npink eye
+Nom Apt Nursery Stacker=Distortion:\nstacker clown
+Nom Apt Nursery Window=Opening/Closing:\nwindow
+Nom Apt Nursery Totem=Configuration:\ntotem
+Nom Apt Nursery Blocks=Orientation:\ntoy blocks
+Nom Apt Nursery Car=Orientation:\ntoy car
+Nom Apt Nursery Feet=Entity:\nfeet
+Nom Apt Nursery Hitch=Shadow:\nplump man
+Nom Apt Nursery Chair=Movement:\nrocking chair
+Nom Apt Nursery Horse=Movement:\nrocking horse
+Nom Apt Nursery CornerBoy=Materialization:\ncorner boy
+Nom Apt Nursery Zombie=Painting:\nzombie
+Nom Apt Nursery GrudgeGirl=Painting:\ngrudge girl
+Nom Apt Nursery PumpkinHead=Painting:\npumpkin head
+Nom Apt Nursery Jack=Movement:\njack-in-the-box
+Nom Apt Nursery Baby=Apparition:\nbaby rosemary
+Nom Apt Nursery Monster=Materialization:\nmonster under the bed
+Nom Apt Nursery Top=Orientation:\ntop
+Nom Apt Nursery Darko=Transformation:\ndark rabbit
+Nom Apt Nursery Hand=Shadow:\nwitch’s hand
+Nom Apt Nursery Toycutter=Entity:\nToycutter
+Nom Apt Nursery WindupKnight=Displacement:\nWind-up Knight
+Nom Apt Nursery BlueTeddy=Displacement:\nblue teddy
+Nom Apt Nursery Arson=Cryptograph:\narson
+Nom Apt Nursery Spider=Creature:\nspider
+
+### APARTMENT
+
+Nom Fake Clock Apt=Clock:\nIC:UP
+
+### HOUSE
+
+Nom Fake Clock House=Clock:\n77:34
+
+### HOUSE/HOUSE EXTERIOR
+
+Nom House Exterior UFO=Unidentified:\nflying object
+Nom House Exterior Windmill=Transformation:\nwindmill
+Nom House Exterior Sadako=Entity:\nOkiku
+Nom House Exterior Lowry=Entity:\nLowry
+Nom House Exterior Axe=Materialization:\naxe
+Nom House Exterior Corpse=Entity:\ncorpse
+Nom House Exterior Chimney=Displacement:\nchimney
+Nom House Exterior FrontDoor=Opening/Closing:\nfront door
+Nom House Exterior Pumpkin=Materialization:\nJack-o’-lantern
+Nom House Exterior TrashEyeball=Possession:\ntrash eyeball
+Nom House Exterior Outhouse=Vanishing:\nouthouse
+Nom House Exterior CastleBarn=Transformation:\ncastle barn
+Nom House Exterior Raven=Creature:\nraven
+Nom House Exterior PicnicTable=Orientation:\npicnic table
+Nom House Exterior Woodcutter=Entity:\nWoodcutter
+Nom House Exterior Radioactive=Transformation:\nradioactive barrel
+Nom House Exterior ExtraTree=Materialization:\nextra tree
+Nom House Exterior Moon=Transformation:\nmoon
+Nom House Exterior CowSkull=Movement:\ncow skull
+Nom House Exterior Bicycle=Orientation:\nbicycle
+Nom House Exterior RecliningStatue=Apparition:\nreclining man
+Nom House Exterior Grave=Transformation:\ngrave
+Nom House Exterior Owl=Creature:\nchonky owl
+Nom House Exterior Steeple=Vanishing:\nsteeple
+Nom House Exterior BarnLight=Illumination:\nbarn light
+
+### HOUSE/HOUSE LIVING ROOM
+
+Nom House Living Window=Vanishing:\nboarded window
+Nom House Living Metronome=On/Off:\nmetronome
+Nom House Living Ofuda=Materialization:\nofuda
+Nom House Living GetOut=Materialization:\nGET OUT!
+Nome House Living DoubleTrouble=Configuration:\ndouble trouble
+Nom House Living Umbrella=Materialization:\numbrella
+Nom House Living JosiePortrait=Orientation:\nJosie portrait
+Nom House Living Urn=Displacement:\nurn
+Nom House Living ArmChair=Entity:\narm chair
+Nom House Living MingVases=Configuration:\nMing vases
+Nom House Living CornerBoy=Entity:\ncursed man
+Nom House Living gfcEyeball=Possession:\ngrandfather clock eyeball
+Nom House Living Radiator=Displacement:\nradiator
+Nom House Living ChimneySkull=Materialization:\nchimney skull
+Nom House Living MantleCandle=Vanishing:\nmantle candle
+Nom House Living gfClockBust=Apparition:\njudgy bust
+Nom House Living PianoKeys=Opening/Closing:\npiano fallboard
+Nom House Living Woodcutter=Entity:\nWoodcutter
+Nom House Living PianoLeg=Materialization:\npiano chair leg
+Nom House Living TableDrawers=Opening/Closing:\ntable drawers
+Nom House Living SkullPortrait=Painting:\nBullard portrait
+Nom House Living WitchySymbol=Orientation:\nwitchy symbol
+Nom House Living Neptune=Apparition:\nNeptune
+Nom House Living DoorwayPosts=Vanishing:\ntransom post
+Nom House Living CornerHand=Entity:\ncreeping hand
+
+### HOUSE/HOUSE KITCHEN
+
+Nom House Kitchen WallDoor=Vanishing:\nwall door
+Nom House Kitchen Fan=On/Off:\nfan
+Nom House Kitchen Freezer=Opening/Closing:\nfreezer
+Nom House Kitchen BadParent=Drawing:\nbad parents
+Nom House Kitchen Toaster=On/Off:\ntoaster
+Nom House Kitchen EyeballStew=Possession:\neyeball stew
+Nom House Kitchen DreamLadder=Chasm:\ndream ladder
+Nom House Kitchen MeatHand=Transformation:\nmeat hand
+Nom House Kitchen Table=Transformation:\nkitchen table
+Nom House Kitchen Sweater=Transformation:\nsignature sweater
+Nom House Kitchen Cake=Movement:\ncake
+Nom House Kitchen Keyboard=Transformation:\nkeyboard
+Nom House Kitchen Corpse=Entity:\ncorpse
+Nom House Kitchen Eggplant=Transformation:\neggplant
+Nom House Kitchen Shelves=Configuration:\nshelves
+Nom House Kitchen FryingPan=Materialization:\nfrying pan
+Nom House Kitchen DoorJiggle=Movement:\ndoor handle
+Nom House Kitchen Cabinet=Opening/Closing:\nit escaped!
+Nom House Kitchen Lights=Vanishing:\nceiling light
+Nom House Kitchen Bottles=Vanishing:\nbottles
+Nom House Kitchen Windowcutter=Entity:\nWindowcutter
+Nom House Kitchen SinkSkull=Transformation:\nsink skull
+Nom House Kitchen PaperBag=Materialization:\npaper bag
+Nom House Kitchen Chess=Displacement:\nchess piece
+Nom House Kitchen Foils=Configuration:\nfoils
+Nom House Kitchen Jars=Configuration:\njars
+Nom House Kitchen BasketBoat=Materialization:\nbasket boat
+
+### HOUSE/HOUSE STUDY
+
+Nom House Study Book Stack=Materialization:\nstack o’ books
+Nom House Study Neon Sign=Materialization:\nneon sign
+Nom House Study Telephone=Displacement:\ntelephone
+Nom House Study Typewriter=Possession:\ntype rider
+Nom House Study Bookshelf=Orientation:\nbookshelf
+Nom House Study Spinning Chair=Movement:\nchair
+Nom House Study Necronomicon=Transformation:\nNecronomicon
+Nom House Study Television=Possession:\ntelevision eyeball
+Nom House Study Dirty Tapes=Transformation:\ndirty tapes
+Nom House Study Cabinet=Opening/Closing:\ncabinet
+Nom House Study Record Player=On/Off:\nrecord player
+Nom House Study Tongue=Possession:\ntongue
+Nom House Study Map=Transformation:\nmap
+Nom House Study White Mask=Vanishing:\nWoodcutter’s mask
+Nom House Study Pistol=Transformation:\npistol
+Nom House Study Wrestlers=Orientation:\nThe Wrestlers
+Nom House Study Globe=Orientation:\nglobe
+Nom House Study Secret Stairs=Unveiling:\nsecret stairs
+Nom House Study Desk Drawer=Opening/Closing:\ndesk drawer
+Nom House Study Devil Mask=Orientation:\ndevil mask
+Nom House Study Cake=Transformation:\ncake
+Nome House Study Door=Mirroring:\ndoor
+Nom House Study Oval Mirror=Entity:\nWoodcutter
+Nom House Study Power Cord=Displacement:\npower cord
+Nom House Study Whiskey=Configuration:\nwhiskey
+Nom House Study Coffee Table=Movement:\ncoffee table
+Nom House Study Rug=Vanishing:\nrug
+Nom House Study Couch Hands=Entity:\ncouch hands
+Nom House Study Tin Can=Transformation:\ncan o’ pineapple
+Nom House Study Collapse=Displacement:\ntoppled book
+Nom House Study SnowWoman=Painting:\nSnow Woman
+Nom House Study Red Car=Painting:\nlegally distinct red vehicle
+Nom House Study Rabbit Ears=Orientation:\nrabbit ears
+
+### HOUSE/HOUSE BATHROOM
+
+Nom House Bathroom Shower Eyeball=Possession:\nshower eyeball
+Nom House Bathroom Shower Statue=Apparition:\nshowering woman
+Nom House Bathroom Monkey Mask=Entity:\nmonkey mask
+Nom House Bathroom Bath Mat=Vanishing:\nbath mat
+Nom House Bathroom Toiletries=Configuration:\ntoiletries
+Nom House Bathroom Cabinet=Opening/Closing:\ncabinet door
+Nom House Bathroom Plunger=Materialization:\nplunger
+Nom House Bathroom Mirror Intruder=Entity:\nWoodcutter
+Nom House Bathroom Sink Towel=Vanishing:\nhand towel
+Nom House Bathroom Dentures=Configuration:\ndentures
+Nom House Bathroom Toilet Spider=Creature:\ntoilet spider
+Nom House Bathroom Straight Blade=Transformation:\nstraight razor
+Nom House Bathroom Door=Opening/Closing:\nHey! Someone’s in here!
+Nom House Bathroom Drop Soap=Displacement:\ndropped the soap
+Nom House Bathroom Tub Hand=Transformation:\ntub hand
+Nom House Bathroom Wall Mirror=Transformation:\nwall mirror
+Nom House Bathroom Shower Head=Orientation:\nshower head
+Nom House Bathroom Shower Razor=Orientation:\nshower razor
+Nom House Bathroom Shower Towel=Vanishing:\nbath towel
+Nom House Bathroom Shadow=Shadow:\nlurker
+Nom House Bathroom Light Switch=Displacement:\nlight switch
+Nom House Bathroom Toothpaste=Squeezed:\ntoothpaste
+Nom House Bathroom Bath Candle=Transformation:\nbath candle
+Nom House Bathroom Bricks=Transformation:\nbrick window
+
+### HOUSE/HOUSE BEDROOM
+
+Nom House Bedroom Mirror Lowry=Entity:\nman in the mirror
+Nom House Bedroom Tunnel=Unveiling:\nfireplace tunnel
+Nom House Bedroom Door=Opening/Closing:\nbedroom door
+Nom House Bedroom Swing=Materialization:\nswing
+Nom House Bedroom Peeking Statue=Apparition:\npeeking man
+Nom House Bedroom Otherworldly Arms=Entity:\notherworldly arms
+Nom House Bedroom Show Feet=Painting:\nShow Feet
+Nom House Bedroom Sheets=Entity:\nblanket body
+Nom House Bedroom Mannequin=Displacement:\nmannequin
+Nom House Bedroom Shutters=Opening/Closing:\nshutters
+Nom House Bedroom Camcorder=Orientation:\ncamcorder
+Nom House Bedroom Chuckles=Possession:\nChuckles
+Nom House Bedroom Mirror Statue=Apparition:\nwoman weeping
+Nom House Bedroom Safe=Opening/Closing:\nsafe
+Nom House Bedroom Handcuffs=Bedazzle:\nhandcuffs
+Nom House Bedroom Window Eyeball=Possession:\nwindowsill eyeball
+Nom House Bedroom Monkey Bars=Materialization:\nmonkey bars
+Nom House Bedroom Mounted Skull=Transformation:\nmounted skull
+Nom House Bedroom Urn=Materialization:\nurn
+Nom House Bedroom Bucket=Orientation:\nbucket
+Nom House Bedroom Floor Door=Transformation:\nfloor door
+Nom House Bedroom Big Feet=Entity:\nbig feet
+Nom House Bedroom Woodcutter=Entity:\nWoodcutter
+Nom House Bedroom Kitty=Shadow:\ncat
+Nom House Bedroom Boom Mic=Materialization:\nboom mic
+Nom House Bedroom Stretching Statue=Apparition:\nbashful woman
+Nom House Bedroom Suitcase=Displacement:\nsuitcase
+Nom House Bedroom Freddy Hat=Displacement:\nsignature hat
+Nom House Bedroom Wardrobe Fridge=Transformation:\nwardrobe fridge
+Nom House Bedroom Chest=Vanishing:\nchest
+Nom House Bedroom VHS=Transformation:\nVHS tape
+
+### HOUSE/HOUSE BASEMENT
+
+Nom House Basement Pipe=Materialization:\npipe
+Nom House Basement Ghost=Possession:\nghost!
+Nom House Basement Woodcutter=Entity:\nWoodcutter
+Nom House Basement Crate=Cryptograph:\nfartic explosion
+Nom House Basement Manhole=Materialization:\nmanhole
+Nom House Basement Footsteps=Shadow:\nfootsteps
+Nom House Basement Passage=Unveiling:\nsecret passage
+Nom House Basement Blood=Materialization:\nbloody trail
+Nom House Basement Die=Cryptograph:\nD-I-E
+Nom House Basement Tree=Transformation:\ntree
+Nom House Basement Drawers=Displacement:\nred drawers
+Nom House Basement Kitty=Creature:\nkitty
+Nom House Basement RedBox=Displacement:\nred box
+Nom House Basement Night=Unveiling:\nstarry night
+Nom House Basement Slide=Materialization:\nslide
+Nom House Basement Railings=Vanishing:\nrailings
+Nom House Basement Eyeball=Possession:\nbowling (eye)ball
+Nom House Basement Spider=Creature:\nspider
+Nom House Basement Skull=Possession:\nparty skull
+Nom House Basement Knife=Displacement:\nknife
+Nom House Basement Shackles=Vanishing:\nshackles
+Nom House Basement WagonWheel=Movement:\nwagon wheel
+Nom House Basement Stairs=Unveiling:\nstairway to hell
+Nom House Basement Light=Materialization:\npendant lamp
+Nom House Basement Statue=Apparition:\nman on cellphone
+Nom House Basement Paint Bucket=Orientation:\npaint bucket
+Nom House Basement Scanner=Screen:\nbiometric scanner
+Nom House Basement Monkey=Materialization:\nthat damn monkey
+Nom House Basement Chair=Materialization:\ntotally normal chair
+Nom House Basement FreezerFace=Entity:\nbig frozen face
+Nom House Basement Door Symbol=Transformation:\nradioactive symbol
+Nom House Basement Puddle=Materialization:\npuddle
+Nom House Basement Hand=Entity:\ndrapery hand
+
+### PENALTY
+
+Penalty Text Divider=/
+Penalty Info Text=©20XX GOTCHA Systems, a division of Cravencorp
+Penalty Text 01=Too many incorrect submissions
+Penalty Text 02=Prove you are not a demon
+Penalty Text 03=Find ALL the cheese
+Penalty Text Complete=All cheese found. Carry on
+Penalty Cheese Found=Cheese found
+Penalty Cheese Not Found=Error:\nCheese not found
+Penalty Text 02 House=Prove you are human
+Penalty Text 03 House=Count the fish
+Penalty Text Complete House=Fish successfully counted. Carry on
+Penalty ButtonA House=4
+Penalty ButtonB House=5
+Penalty ButtonC House=6
+Penalty ButtonD House=7
+Penalty ButtonE House=8
+Penalty Text Total Fish=Total Fish:
+Penalty Text 02 Apt=Regain your composure
+Penalty Text 03 Apt=Squeak the rubber duckies
+Penalty Duck Found=Duckie squeaked
+Penalty Duck Not Found=Error:\nno duckie
+Penalty Text Complete Apt=All rubber duckies squeaked. Carry on
+Penalty Ad Skip=WATCH AD TO SKIP
+
+### ROOM TITLES
+
+room camera=Camera
+room screen=Screen
+room text=Room
+room museum 1=Entrance
+room museum 2=Modern Art
+room museum 3=Dinosaurs
+room museum 4=Storage
+room museum 5=Egyptian
+room museum 6=Courtyard
+room apartement 1=Entryway
+room apartement 2=Lobby
+room apartement 3=Hallway
+room apartement 4=Elevator
+room apartement 5=Apartment
+room apartement 6=Nursery
+room house 1=Exterior
+room house 2=Living Room
+room house 3=Kitchen
+room house 4=Study
+room house 5=Bathroom
+room house 6=Bedroom
+room house 7=Basement
+
+### ROOM TITLE ANOMALIES
+
+Museum Room Title 1=Entrails
+Museum Room Title 2=Modern Fart
+Museum Room Title 3=Demonosaurs
+Museum Room Title 4=Morgue
+Museum Room Title 5=Encryption
+Museum Room Title 6=Graveyard
+Apartment Room Title 1=Earlygrave
+Apartment Room Title 2=Bloody
+Apartment Room Title 3=Hellway
+Apartment Room Title 4=Hellevator
+Apartment Room Title 5=Departed\n
+Apartment Room Title 6=Murdery
+House Room Title 1=Crime Scene
+House Room Title 2=Dying Room
+House Room Title 3=Dead Meat
+House Room Title 4=Death Note
+House Room Title 5=Dead Ass
+House Room Title 6=Deadroom
+House Room Title 7=Body Bags
+Nom Museum Room Title 1=Cryptograph:\nEntrails
+Nom Museum Room Title 2=Cryptograph:\nModern Fart
+Nom Museum Room Title 3=Cryptograph:\nDemonosaurs
+Nom Museum Room Title 4=Cryptograph:\nMorgue
+Nom Museum Room Title 5=Cryptograph:\nEncryption
+Nom Museum Room Title 6=Cryptograph:\nGraveyard
+Nom Apt Room Title 1=Cryptograph:\nEarlygrave
+Nom Apt Room Title 2=Cryptograph:\nBloody
+Nom Apt Room Title 3=Cryptograph:\nHellway
+Nom Apt Room Title 4=Cryptograph:\nHellevator
+Nom Apt Room Title 5=Cryptograph:\nDeparted
+Nom Apt Room Title 6=Cryptograph:\nMurdery
+Nom House Room Title 1=Cryptograph:\nCrime Scene
+Nom House Room Title 2=Cryptograph:\nDying Room
+Nom House Room Title 3=Cryptograph:\nDead Meat
+Nom House Room Title 4=Cryptograph:\nDeath Note
+Nom House Room Title 5=Cryptograph:\nDead Ass
+Nom House Room Title 6=Cryptograph:\nDeadroom
+Nom House Room Title 7=Cryptograph:\nBody Bags
+room museum 2 anomaly=Modern Fart
+Nom House Dying Room=Dying Room
+
+### CREDITS
+
+Credits Created By=Created By\n<color=“#ffffff”>Casey RICHARDSON
+Credits Art=Art\n<color=“#ffffff”>Mike WITT
+Credits Producer=Producer\n<color=“#ffffff”>Gregory LOVE
+Credits Music=Music\n<color=“#ffffff”>Connor WITT
+Credits Additional Art=Additional Art\n<color=“#ffffff”>Brave Zebra
+
+### ACHIEVEMENTS
+
+Nom Fakeout Achievement=Aberration:\nfake achievement
+Fakeout Ach Mus Title=“Achievement” unlocked:\n Museum Anomaly
+Fakeout Ach Apt Title=“Achievement” unlocked:\n Apartment Anomaly
+Fakeout Ach Hse Title=“Achievement” unlocked:\n House Anomaly
+Achievements Title=ACHIEVEMENTS
+Ach Title BeatEasyApt=Achievement Unlocked:\nApartment 1st Floor
+Ach Title BeatNormApt=Achievement Unlocked:\nApartment 2nd Floor
+Ach Title BeatHardApt=Achievement Unlocked:\nApartment 3rd Floor
+Ach Title Spiders=Achievement Unlocked:\nArachnophobia
+Ach Title CursedMan=Achievement Unlocked:\nBewitched
+Ach Title TeddyBears=Achievement Unlocked:\nChild’s Play
+Ach Title Creepshow=Achievement Unlocked:\nCreepshow
+Ach Title Fishmonger=Achievement Unlocked:\nDemons Can’t Count Fish
+Ach Title Cheesemonger=Achievement Unlocked:\nDemons Can’t See Cheese
+Ach Title Duckmonger=Achievement Unlocked:\nDemons Hate Rubber Duckies
+Ach Title Okiku=Achievement Unlocked:\nDweller
+Ach Title Eyeballs=Achievement Unlocked:\nEyes Up Here
+Ach Title TRex=Achievement Unlocked:\nHangry
+Ach Title Owls=Achievement Unlocked:\nHooters
+Ach Title BeatEasyHse=Achievement Unlocked:\nHouse (Creepy)
+Ach Title BeatNormHse=Achievement Unlocked:\nHouse (Haunted)
+Ach Title BeatHardHse=Achievement Unlocked:\nHouse (Hellish)
+Ach Title BeatEasyMus=Achievement Unlocked:\nMuseum - First Exhibit
+Ach Title BeatNormMus=Achievement Unlocked:\nMuseum - Second Exhibit
+Ach Title BeatHardMus=Achievement Unlocked:\nMuseum - Third Exhibit
+Ach Title Edmund=Achievement Unlocked: \nNo Smoking in the Museum
+Ach Title Woodcutter=Achievement Unlocked:\nNoh Way!
+Ach Title Dummy=Achievement Unlocked:\nPuppet Master
+Ach Title UFO=Achievement Unlocked:\nSmallest Anomaly Ever
+Ach Title Jack=Achievement Unlocked: \nSmile
+Ach Title Snowman=Achievement Unlocked:\nSnowball’s Chance
+Ach Title Spiral=Achievement Unlocked:\nSpiral
+Ach Title Total100=Achievement Unlocked:\nStrange Things
+Ach Title Total250=Achievement Unlocked:\nStranger Things
+Ach Title Total500=Achievement Unlocked:\nStrangest Things
+Ach Title Television=Achievement Unlocked:\nTV Freak
+Ach Title Fullscreens=Achievement Unlocked:\nV/H/S
+Ach Desc BeatEasyApt=Complete Apartment on Easy difficulty.
+Ach Desc BeatNormApt=Complete Apartment on Normal difficulty.
+Ach Desc BeatHardApt=Complete Apartment on Hard difficulty.
+Ach Desc Spiders=Find a spider anomaly in each level.
+Ach Desc CursedMan=Find the cursed man in the House.
+Ach Desc TeddyBears=Find all teddy bear anomalies in the Apartment.
+Ach Desc Creepshow=Find the dirty tapes in the House.
+Ach Desc Fishmonger=Count 25 total fish.
+Ach Desc Cheesmonger=Find 25 total cheese wedges.
+Ach Desc Duckmonger=Squeak 25 total rubber duckies.
+Ach Desc Okiku=Find the Okiku anomaly in the House.
+Ach Desc Eyeballs=Find 12 different eyeball anomalies.
+Ach Desc TRex=T-Rex finds you.
+Ach Desc Owls=Find 3 different owl anomalies.
+Ach Desc BeatEasyHse=Complete House on Easy difficulty.
+Ach Desc BeatNormHse=Complete House on Normal difficulty.
+Ach Desc BeatHardHse=Complete House on Hard difficulty.
+Ach Desc BeatEasyMus=Complete Museum on Easy difficulty.
+Ach Desc BeatNormMus=Complete Museum on Normal difficulty.
+Ach Desc BeatHardMus=Complete Museum on Hard difficulty.
+Ach Desc Edmund=Find Edmund in Egypt.
+Ach Desc Woodcutter=Find 12 different Woodcutter anomalies.
+Ach Desc Dummy=Find all Chuckles anomalies.
+Ach Desc UFO=Find the UFO in the House.
+Ach Desc Jack=Find the evil jack-in-the-box in the Museum.
+Ach Desc Snowman=Find the snowman in the Apartment.
+Ach Desc Spiral=Get hypnotized in the Apartment.
+Ach Desc Total100=Fix 100 anomalies in total.
+Ach Desc Total250=Fix 250 anomalies in total.
+Ach Desc Total500=Fix 500 anomalies in total.
+Ach Desc Television=Find the television anomaly in the House.
+Ach Desc Fullscreens=Fix 15 different full-screen anomalies.
+Ach Name BeatEasyApt=Apartment 1st Floor
+Ach Name BeatNormApt=Apartment 2nd Floor
+Ach Name BeatHardApt=Apartment 3rd Floor
+Ach Name Spiders=Arachnophobia
+Ach Name CursedMan=Bewitched
+Ach Name TeddyBears=Child’s Play
+Ach Name Creepshow=Creepshow
+Ach Name Fishmonger=Demons Can’t Count Fish
+Ach Cheesemonger=Demons Can’t See Cheese
+Ach Name Duckmonger=Demons Hate Rubber Duckies
+Ach Name Okiku=Dweller
+Ach Name Eyeballs=Eyes Up Here
+Ach Name TRex=Hangry
+Ach Name Owls=Hooters
+Ach Name BeatEasyHse=House (Creepy)
+Ach Name BeatNormHse=House (Haunted)
+Ach Name BeatHardHse=House (Hellish)
+Ach Name BeatEasyMus=Museum - First Exhibit
+Ach Name BeatNormMus=Museum - Second Exhibit
+Ach Name BeatHardMus=Museum - Third Exhibit
+Ach Name Edmund=No Smoking in the Museum
+Ach Name Woodcutter=Noh Way
+Ach Name Dummy=Puppet Master
+Ach Name UFO=Smallest Anomaly Ever
+Ach Name Jack=Smile
+Ach Name Snowman=Snowball’s Chance
+Ach Name Spiral=Spiral
+Ach Name Total100=Strange Things
+Ach Name Total250=Stranger Things
+Ach Name Total500=Strangest Things
+Ach Name Television=TV Freak
+Ach Name Fullscreens=V/H/S
+Ach Notification Header=Achievement Unlocked:
+
+### 
+
